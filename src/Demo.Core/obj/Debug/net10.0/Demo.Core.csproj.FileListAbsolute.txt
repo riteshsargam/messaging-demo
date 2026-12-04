@@ -1,0 +1,12 @@
+C:\Users\spriya\messaging-demo\src\Demo.Core\bin\Debug\net10.0\Demo.Core.deps.json
+C:\Users\spriya\messaging-demo\src\Demo.Core\bin\Debug\net10.0\Demo.Core.dll
+C:\Users\spriya\messaging-demo\src\Demo.Core\bin\Debug\net10.0\Demo.Core.pdb
+C:\Users\spriya\messaging-demo\src\Demo.Core\obj\Debug\net10.0\Demo.Core.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\spriya\messaging-demo\src\Demo.Core\obj\Debug\net10.0\Demo.Core.AssemblyInfoInputs.cache
+C:\Users\spriya\messaging-demo\src\Demo.Core\obj\Debug\net10.0\Demo.Core.AssemblyInfo.cs
+C:\Users\spriya\messaging-demo\src\Demo.Core\obj\Debug\net10.0\Demo.Core.csproj.CoreCompileInputs.cache
+C:\Users\spriya\messaging-demo\src\Demo.Core\obj\Debug\net10.0\Demo.Core.sourcelink.json
+C:\Users\spriya\messaging-demo\src\Demo.Core\obj\Debug\net10.0\Demo.Core.dll
+C:\Users\spriya\messaging-demo\src\Demo.Core\obj\Debug\net10.0\refint\Demo.Core.dll
+C:\Users\spriya\messaging-demo\src\Demo.Core\obj\Debug\net10.0\Demo.Core.pdb
+C:\Users\spriya\messaging-demo\src\Demo.Core\obj\Debug\net10.0\ref\Demo.Core.dll

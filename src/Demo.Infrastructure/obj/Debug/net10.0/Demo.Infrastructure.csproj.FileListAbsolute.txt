@@ -1,0 +1,16 @@
+C:\Users\spriya\messaging-demo\src\Demo.Infrastructure\bin\Debug\net10.0\Demo.Infrastructure.deps.json
+C:\Users\spriya\messaging-demo\src\Demo.Infrastructure\bin\Debug\net10.0\Demo.Infrastructure.dll
+C:\Users\spriya\messaging-demo\src\Demo.Infrastructure\bin\Debug\net10.0\Demo.Infrastructure.pdb
+C:\Users\spriya\messaging-demo\src\Demo.Infrastructure\bin\Debug\net10.0\Demo.Core.dll
+C:\Users\spriya\messaging-demo\src\Demo.Infrastructure\bin\Debug\net10.0\Demo.Core.pdb
+C:\Users\spriya\messaging-demo\src\Demo.Infrastructure\obj\Debug\net10.0\Demo.Infrastructure.csproj.AssemblyReference.cache
+C:\Users\spriya\messaging-demo\src\Demo.Infrastructure\obj\Debug\net10.0\Demo.Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\spriya\messaging-demo\src\Demo.Infrastructure\obj\Debug\net10.0\Demo.Infrastructure.AssemblyInfoInputs.cache
+C:\Users\spriya\messaging-demo\src\Demo.Infrastructure\obj\Debug\net10.0\Demo.Infrastructure.AssemblyInfo.cs
+C:\Users\spriya\messaging-demo\src\Demo.Infrastructure\obj\Debug\net10.0\Demo.Infrastructure.csproj.CoreCompileInputs.cache
+C:\Users\spriya\messaging-demo\src\Demo.Infrastructure\obj\Debug\net10.0\Demo.Infrastructure.sourcelink.json
+C:\Users\spriya\messaging-demo\src\Demo.Infrastructure\obj\Debug\net10.0\Demo.Inf.DA525600.Up2Date
+C:\Users\spriya\messaging-demo\src\Demo.Infrastructure\obj\Debug\net10.0\Demo.Infrastructure.dll
+C:\Users\spriya\messaging-demo\src\Demo.Infrastructure\obj\Debug\net10.0\refint\Demo.Infrastructure.dll
+C:\Users\spriya\messaging-demo\src\Demo.Infrastructure\obj\Debug\net10.0\Demo.Infrastructure.pdb
+C:\Users\spriya\messaging-demo\src\Demo.Infrastructure\obj\Debug\net10.0\ref\Demo.Infrastructure.dll
